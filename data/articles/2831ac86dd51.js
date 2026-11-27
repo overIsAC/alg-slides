@@ -1,0 +1,1 @@
+(window.LART=window.LART||{})["组合计数/Polya定理"]="<p><img loading=\"lazy\" decoding=\"async\" alt=\"\" src=\"assets/attachments/dcb688_Pasted image 20261127165210.png\" /></p>\n\n<p><img loading=\"lazy\" decoding=\"async\" alt=\"\" src=\"assets/attachments/b9afdb_Pasted image 20261127165216.png\" /></p>\n<div class=\"blanks\" style=\"height:1.85em\"></div>";
